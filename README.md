@@ -47,6 +47,7 @@ Tools that help AI organize information visually.
 # 📝 Notes & Knowledge Management
 
 - **[Apple Notes MCP](https://github.com/RafalWilinski/mcp-apple-notes)** — Interact with Apple Notes through AI.
+- **[Enterprise Ego](https://enterpriseego.cafeboon.com/docs)** - Keep company AI conversations in your own storage through the official APIs of Claude Enterprise, ChatGPT Enterprise and Microsoft 365 Copilot, with Gemini and Perplexity in Beta, Claude Team through uploaded exports and MCP access for administrators only.
 - **[Google Keep MCP](https://github.com/feuerdev/keep-mcp)** — Read, create, update, and delete Google Keep notes.
 - **[HackMD MCP](https://github.com/yuna0x0/hackmd-mcp)** — Access and manage HackMD notes from AI assistants.
 - **[Liminal](https://github.com/jaybro2042-alt/liminality-mcp)** — Turn objectives into structured work from any MCP client: scope, constraints, gaps, research and next steps, with continuity carried across sessions.
