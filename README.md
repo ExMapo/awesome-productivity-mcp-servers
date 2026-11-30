@@ -91,6 +91,7 @@ Tools that help AI organize information visually.
 
 - **[Cal.com MCP](https://github.com/Danielpeter-99/calcom-mcp)** — Manage Cal.com event types, bookings, and scheduling data.
 - **[CalDAV MCP](https://github.com/dominik1001/caldav-mcp)** — Expose calendar operations to AI assistants through CalDAV.
+- **[Genaya Connect](https://developer.genaya.com/mcp)** — Official hosted MCP server for Genaya, an app that runs service businesses: ask about appointments, clients and invoices, and prepare tasks, reschedules or invoice drafts that the member confirms. Remote: `https://api.genaya.com/mcp` (OAuth sign-in).
 - **[MintMCP](https://github.com/mintmcp/servers)** — MCP integrations for Google Calendar, Gmail, Outlook Calendar, and Outlook.
 - **[Nextcloud Calendar MCP](https://github.com/Cheffromspace/mcp-nextcloud-calendar)** — Manage calendars, events, and attendees.
 - **[Routine MCP](https://github.com/routineco/mcp-server)** — Work with calendar events, tasks, and notes.
