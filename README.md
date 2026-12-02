@@ -89,6 +89,7 @@ Tools that help AI organize information visually.
 
 # 📅 Calendar & Scheduling
 
+- **[Agent Desk](https://yellowstake.com/tools/agent-desk)** — Agent Desk tells US insurance agents whether they can call, autodial or text a lead right now, and when they can if not.
 - **[Cal.com MCP](https://github.com/Danielpeter-99/calcom-mcp)** — Manage Cal.com event types, bookings, and scheduling data.
 - **[CalDAV MCP](https://github.com/dominik1001/caldav-mcp)** — Expose calendar operations to AI assistants through CalDAV.
 - **[MintMCP](https://github.com/mintmcp/servers)** — MCP integrations for Google Calendar, Gmail, Outlook Calendar, and Outlook.
