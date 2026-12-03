@@ -203,6 +203,7 @@ Tools that help AI organize information visually.
 
 - **[BigQuery MCP](https://github.com/LucasHild/mcp-server-bigquery)** — Query BigQuery data through MCP.
 - **[Excel MCP](https://github.com/haris-musa/excel-mcp-server)** — Read, write, format, chart, and manage Excel workbooks.
+- **[Improvado MCP](https://github.com/tekliner/improvado-mcp)** - Query connected marketing data and summarize campaign performance from an Improvado workspace. Requires an Improvado account and OAuth sign-in.
 - **[Invokely](https://invokely.ai/docs)**: Query source-cited official statistics by indicator and place, with time series, comparisons, and rankings for the U.S., EU, Spain, other countries and the world.
 - **[MotherDuck MCP](https://github.com/motherduckdb/mcp-server-motherduck)** — Query and analyze MotherDuck and DuckDB data.
 - **[Powerdrill MCP](https://github.com/powerdrillai/powerdrill-mcp)** — Analyze datasets with AI.
