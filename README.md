@@ -125,6 +125,7 @@ Tools that help AI organize information visually.
 
 # 📄 Documents & Files
 
+- **[All AI Data API](https://github.com/aifusionone/allai-mcp)** — Hosted remote MCP with tools for documents, PDFs, codes and data.
 - **[Box MCP](https://github.com/box-community/mcp-server-box)** — Interact with content stored in Box.
 - **[Fast Filesystem MCP](https://github.com/efforthye/fast-filesystem-mcp)** — Advanced file reading, writing, directory operations, and search.
 - **[Files MCP](https://github.com/flesler/mcp-files)** — Search and edit files efficiently.
