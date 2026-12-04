@@ -115,6 +115,7 @@ Tools that help AI organize information visually.
 - **[Fetch MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch)** — Fetch and convert web content for AI usage.
 - **[Firecrawl MCP](https://github.com/mendableai/firecrawl-mcp-server)** — Extract structured information from websites.
 - **[Google News MCP](https://github.com/ChanMeng666/server-google-news)** — Search and categorize Google News.
+- **[Groundsocial MCP](https://groundsocial.dev/mcp)** — Read public posts, comments, profiles and search results from Reddit, X, TikTok, Instagram, YouTube, LinkedIn and 70+ other platforms through a hosted remote MCP server.
 - **[Jina Reader MCP](https://github.com/wong2/mcp-jina-reader)** — Convert web pages into AI-friendly Markdown.
 - **[Kagi Search MCP](https://github.com/kagisearch/kagimcp)** — Search the web using Kagi.
 - **[Perplexity MCP](https://github.com/ppl-ai/modelcontextprotocol)** — Real-time web research powered by Perplexity.
