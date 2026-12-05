@@ -40,6 +40,7 @@ Tools that help AI organize information visually.
 - **[ECharts MCP](https://github.com/hustcc/mcp-echarts)** — Generate charts and visualizations dynamically with AI.
 - **[Mermaid MCP](https://github.com/hustcc/mcp-mermaid)** — Generate Mermaid diagrams and charts through MCP.
 - **[Miro MCP](https://github.com/k-jarzyna/mcp-miro)** — Connect AI assistants with Miro boards and visual collaboration workflows.
+- **[Slatebox](https://github.com/Slatebox/slatebox)** — Open-source (MIT) team canvas: agents draw mind maps, flowcharts, diagrams and Mermaid on a live slate the team edits at the same time. Remote server at `https://app.slatebox.com/mcp`.
 - **[Vega-Lite MCP](https://github.com/isaacwasserman/mcp-vegalite-server)** — Generate data visualizations with Vega-Lite.
 
 ---
