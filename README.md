@@ -181,6 +181,7 @@ Tools that help AI organize information visually.
 
 # 💻 Developer Productivity
 
+- **[500Toolbox MCP](https://www.500toolbox.com/api/mcp)** - Hosted MCP server with 30 tools for network, SEO, hashing, PDF and image utilities, with a free monthly credit tier and pay per successful call pricing.
 - **[Communicate](https://developer.communicate.so/docs/mcp)** — List workspace AI agents through a read-only hosted MCP server authenticated with OAuth client credentials.
 - **[Agent QA](https://github.com/vostride/agent-qa)** — The self-improving QA agent lets coding agents author, run, and triage web and mobile tests through MCP.
 - **[Context7](https://github.com/upstash/context7-mcp)** — Retrieve current library and framework documentation.
