@@ -54,6 +54,7 @@ Tools that help AI organize information visually.
 - **[Obsidian MCP](https://github.com/MarkusPfundstein/mcp-obsidian)** — Interact with Obsidian through its REST API.
 - **[Paperless MCP](https://github.com/baruchiro/paperless-mcp)** — Manage documents and metadata stored in Paperless-NGX.
 - **[Slite MCP](https://github.com/fajarmf/slite-mcp)** — Search and retrieve knowledge stored in Slite.
+- **[Ultra](https://github.com/ultramcp/ultra-plugins)** — Official remote Streamable HTTP MCP server for a team's Ultra workspace, with per-user OAuth: search and update team knowledge, find and run shared skills, and create or find work cards.
 
 ---
 
