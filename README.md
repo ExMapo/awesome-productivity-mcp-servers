@@ -91,6 +91,7 @@ Tools that help AI organize information visually.
 
 - **[Cal.com MCP](https://github.com/Danielpeter-99/calcom-mcp)** — Manage Cal.com event types, bookings, and scheduling data.
 - **[CalDAV MCP](https://github.com/dominik1001/caldav-mcp)** — Expose calendar operations to AI assistants through CalDAV.
+- **[CareerBoom](https://github.com/careerboomAI/careerboom-mcp)** — Hosted MCP server for job search, ATS resumes, cover letters, application tracking, and an interview calendar. OAuth at https://mcp.careerboom.ai.
 - **[MintMCP](https://github.com/mintmcp/servers)** — MCP integrations for Google Calendar, Gmail, Outlook Calendar, and Outlook.
 - **[Nextcloud Calendar MCP](https://github.com/Cheffromspace/mcp-nextcloud-calendar)** — Manage calendars, events, and attendees.
 - **[Routine MCP](https://github.com/routineco/mcp-server)** — Work with calendar events, tasks, and notes.
