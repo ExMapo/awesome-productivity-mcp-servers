@@ -201,6 +201,7 @@ Tools that help AI organize information visually.
 
 # 📊 Data & Spreadsheets
 
+- **[AllRatesToday MCP](https://github.com/AllRates-Today/mcp-server)** — Look up and convert exchange rates, including official central bank rates by date.
 - **[BigQuery MCP](https://github.com/LucasHild/mcp-server-bigquery)** — Query BigQuery data through MCP.
 - **[Excel MCP](https://github.com/haris-musa/excel-mcp-server)** — Read, write, format, chart, and manage Excel workbooks.
 - **[Invokely](https://invokely.ai/docs)**: Query source-cited official statistics by indicator and place, with time series, comparisons, and rankings for the U.S., EU, Spain, other countries and the world.
