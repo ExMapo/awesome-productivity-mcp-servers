@@ -169,6 +169,7 @@ Tools that help AI organize information visually.
 - **[API.market MCP](https://api.market/api/mcp/gateway)** — Discover and call APIs, check usage, and manage subscriptions through a proprietary hosted gateway with OAuth; free tiers and paid plans vary by API.
 - **[Integration App MCP](https://github.com/integration-app/mcp-server)** — Interact with SaaS applications through unified integrations.
 - **[Knit MCP](https://developers.getknit.dev/docs/knit-mcp-server-getting-started)** — Connect AI assistants to thousands of business tools.
+- **[Lead Scorer](https://lead-scorer.com/docs/mcp)** — Connect a CRM list to an assistant to qualify contacts and prepare outreach drafts for review.
 - **[Make MCP](https://github.com/integromat/make-mcp-server)** — Turn Make scenarios into callable AI tools.
 - **[Rube](https://rube.composio.dev/)** — Connect AI assistants with hundreds of applications.
 - **[Tale](https://github.com/tale-project/tale)** — Build and run Tale automations and retrieve organization knowledge through MCP.
