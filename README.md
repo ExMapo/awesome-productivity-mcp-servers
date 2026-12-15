@@ -120,6 +120,7 @@ Tools that help AI organize information visually.
 - **[Perplexity MCP](https://github.com/ppl-ai/modelcontextprotocol)** — Real-time web research powered by Perplexity.
 - **[Search1API MCP](https://github.com/fatwang2/search1api-mcp)** — Search, crawl, and retrieve web information.
 - **[Tavily MCP](https://github.com/tavily-ai/tavily-mcp)** — Search and extract information for AI agents.
+- **[Unhidea Research & Market Intelligence MCP](https://unhidea.com/en/mcp)** — Strictly read-only remote Streamable HTTP MCP v2.0 server (`https://mcp.unhidea.com/mcp`) with 11 tools and 8 workflow prompts for institutional equity research commentary, multi-bank briefings, live market flash, calendars, U.S. Congress trades, and SPX options stress.
 
 ---
 
