@@ -60,6 +60,7 @@ Tools that help AI organize information visually.
 # ✅ Tasks & To-Do Management
 
 - **[Dart MCP](https://github.com/its-dart/dart-mcp-server)** — Work with tasks, documents, and project data.
+- **[KiteTasks](https://github.com/Kitetasks/kitetasks-mcp)** — Hosted server for Google Tasks and read-only Google Calendar: plan a day around your events and manage tasks, with Google OAuth sign-in.
 - **[Project Manager MCP](https://github.com/croffasia/mcp-project-manager)** — Hierarchical task management using ideas, epics, and tasks.
 - **[Reminder MCP](https://github.com/arifszn/reminder-mcp)** — Schedule reminders through Slack or Telegram.
 - **[Routine MCP](https://github.com/routineco/mcp-server)** — Work with tasks, calendars, and notes.
