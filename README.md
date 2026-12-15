@@ -158,6 +158,7 @@ Tools that help AI organize information visually.
 - **[LINE Official Account MCP](https://github.com/line/line-bot-mcp-server)** — Connect AI agents to LINE Messaging.
 - **[RapportScore](https://rapportscore.ai)** — Connect authorized AI assistants to Conversational AI Coaching from recorded conversations and permissioned Team Dynamics reports through a hosted OAuth MCP; Team Dynamics is a limited U.S. pilot.
 - **[Slack MCP](https://github.com/korotovsky/slack-mcp-server)** — Work with Slack workspaces through MCP.
+- **[wa2agent](https://wa2agent.link)** — Hosted, read-only WhatsApp MCP server for Instinct and Muse to find commitments in the team chats you choose.
 - **[Wassenger MCP](https://github.com/wassengerhq/mcp-wassenger)** — Work with WhatsApp messaging.
 - **[Webex MCP](https://github.com/Kashyap-AI-ML-Solutions/webex-messaging-mcp-server)** — Access Cisco Webex messaging.
 
