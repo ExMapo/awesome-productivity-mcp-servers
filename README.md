@@ -173,6 +173,7 @@ Tools that help AI organize information visually.
 - **[Rube](https://rube.composio.dev/)** — Connect AI assistants with hundreds of applications.
 - **[Tale](https://github.com/tale-project/tale)** — Build and run Tale automations and retrieve organization knowledge through MCP.
 - **[TvojeLajky MCP](https://tvojelajky.cz/developers)** — Retrieve Czech Instagram/TikTok service catalogs and CZK quotes, create unpaid orders, and make paid prepaid-credit purchases with customer-authorized OAuth scopes and a finite budget.
+- **[USPS Mail MCP](https://github.com/FlicLabs/usps-mail-mcp)** — Zero-API-key Streamable HTTP (`https://mcpmails.com/mcp/physical`) and stdio MCP server with 17 tools for sending real USPS First-Class letters ($2.49), Handwritten Letters in windowless envelopes with Forever stamps ($5.99), Certified Mail with Electronic Return Receipt ($12.99), photo postcards ($1.99), and EDDM drops via Stripe Checkout or HTTP x402 Base USDC.
 - **[VeyraX MCP](https://github.com/VeyraX/veyrax-mcp)** — Connect AI assistants with multiple APIs and integrations.
 - **[WayStation](https://waystation.ai/connect/mcp-server)** — Universal MCP connectivity for productivity tools.
 - **[Zapier MCP](https://zapier.com/mcp)** — Connect AI agents with thousands of apps.
