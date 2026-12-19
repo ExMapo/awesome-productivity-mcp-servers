@@ -102,6 +102,7 @@ Tools that help AI organize information visually.
 
 - **[Audioscrape MCP](https://www.audioscrape.com/docs/mcp)** — Search podcasts, interviews, talks, and private audio.
 - **[Carbon Voice MCP](https://github.com/PhononX/cv-mcp-server)** — Work with voice messages, conversations, folders, and voice memos.
+- **[GetYouTubeTranscript MCP](https://getyoutubetranscript.com/youtube-mcp-server)** — Fetch YouTube video transcripts, search YouTube, and list channel and playlist videos from MCP clients.
 - **[tl;dv MCP](https://gitlab.com/tldv/tldv-mcp-server)** — Connect AI agents with Google Meet, Zoom, and Microsoft Teams.
 - **[YouTube MCP](https://github.com/anaisbetts/mcp-youtube)** — Retrieve YouTube subtitles for analysis and summarization.
 
