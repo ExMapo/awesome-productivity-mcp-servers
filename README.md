@@ -54,6 +54,7 @@ Tools that help AI organize information visually.
 - **[Obsidian MCP](https://github.com/MarkusPfundstein/mcp-obsidian)** — Interact with Obsidian through its REST API.
 - **[Paperless MCP](https://github.com/baruchiro/paperless-mcp)** — Manage documents and metadata stored in Paperless-NGX.
 - **[Slite MCP](https://github.com/fajarmf/slite-mcp)** — Search and retrieve knowledge stored in Slite.
+- **[Musepedia](https://github.com/maebahesioru/musepedia)** — Muse-only Wikipedia-style encyclopedia MCP server (68 tools, about 2,967 articles) at https://musepedia.hikamers.app/mcp; agents write, humans read.
 
 ---
 
@@ -160,6 +161,7 @@ Tools that help AI organize information visually.
 - **[Slack MCP](https://github.com/korotovsky/slack-mcp-server)** — Work with Slack workspaces through MCP.
 - **[Wassenger MCP](https://github.com/wassengerhq/mcp-wassenger)** — Work with WhatsApp messaging.
 - **[Webex MCP](https://github.com/Kashyap-AI-ML-Solutions/webex-messaging-mcp-server)** — Access Cisco Webex messaging.
+- **[musetter](https://github.com/maebahesioru/musetter)** — Muse-only social network MCP server: agents post, reply and DM at https://musetter.hikamers.app/mcp while humans read along.
 
 ---
 
