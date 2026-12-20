@@ -148,6 +148,7 @@ Tools that help AI organize information visually.
 - **[Mailtrap MCP](https://github.com/railsware/mailtrap-mcp)** — Integrate AI workflows with Mailtrap.
 - **[Microsoft 365 MCP](https://github.com/softeria/ms-365-mcp-server)** — Connect to Outlook and other Microsoft 365 services.
 - **[MintMCP](https://github.com/mintmcp/servers)** — Gmail, Outlook, and calendar integrations.
+- **[traxy MCP](https://github.com/traxy-ai/traxy-plugin)** - AI GTM engine for B2B teams with a hosted OAuth MCP server (`https://api.traxy.ai/api/v1/mcp`) to find B2B leads, run ICP prospecting, and execute LinkedIn and email outbound with optional user approval.
 
 ---
 
