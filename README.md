@@ -156,6 +156,7 @@ Tools that help AI organize information visually.
 - **[Carbon Voice MCP](https://github.com/PhononX/cv-mcp-server)** — Voice-first team communication.
 - **[Google Chat MCP](https://github.com/siva010928/multi-chat-mcp-server)** — Connect AI assistants with Google Chat.
 - **[LINE Official Account MCP](https://github.com/line/line-bot-mcp-server)** — Connect AI agents to LINE Messaging.
+- **[Peeve MCP](https://docs.peeve.ai/mcp/overview)** — Work in Peeve, an AI customer support agent, from your AI assistant: answer and resolve hand-offs, look up customers, work leads and manage your team through a hosted remote OAuth MCP.
 - **[RapportScore](https://rapportscore.ai)** — Connect authorized AI assistants to Conversational AI Coaching from recorded conversations and permissioned Team Dynamics reports through a hosted OAuth MCP; Team Dynamics is a limited U.S. pilot.
 - **[Slack MCP](https://github.com/korotovsky/slack-mcp-server)** — Work with Slack workspaces through MCP.
 - **[Wassenger MCP](https://github.com/wassengerhq/mcp-wassenger)** — Work with WhatsApp messaging.
