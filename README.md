@@ -144,6 +144,7 @@ Tools that help AI organize information visually.
 - **[Email Send MCP](https://github.com/YUHAI0/email-send-mcp)** — Lightweight MCP for sending emails.
 - **[IMAP MCP](https://github.com/dominik1001/imap-mcp)** — Access email through IMAP.
 - **[Inbox Zero MCP](https://github.com/elie222/inbox-zero/tree/main/apps/mcp-server)** — AI-assisted email productivity.
+- **[LinkedCamp MCP](https://docs.linkedcamp.com/mcp/overview)** — Hosted remote MCP server for LinkedIn and email outreach, including campaigns, sequences, leads, the unified inbox and analytics.
 - **[Mailgun MCP](https://github.com/mailgun/mailgun-mcp-server)** — Interact with Mailgun.
 - **[Mailtrap MCP](https://github.com/railsware/mailtrap-mcp)** — Integrate AI workflows with Mailtrap.
 - **[Microsoft 365 MCP](https://github.com/softeria/ms-365-mcp-server)** — Connect to Outlook and other Microsoft 365 services.
