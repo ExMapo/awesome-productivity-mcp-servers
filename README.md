@@ -53,6 +53,7 @@ Tools that help AI organize information visually.
 - **[Notion MCP](https://github.com/makenotion/notion-mcp-server)** — Official Notion MCP server for connecting AI assistants with Notion.
 - **[Obsidian MCP](https://github.com/MarkusPfundstein/mcp-obsidian)** — Interact with Obsidian through its REST API.
 - **[Paperless MCP](https://github.com/baruchiro/paperless-mcp)** — Manage documents and metadata stored in Paperless-NGX.
+- **[ReMynd](https://remyndai.com)** — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - **[Slite MCP](https://github.com/fajarmf/slite-mcp)** — Search and retrieve knowledge stored in Slite.
 
 ---
