@@ -110,6 +110,7 @@ Tools that help AI organize information visually.
 # 🔎 Research & Web Search
 
 - **[AnyCrawl MCP](https://github.com/any4ai/anycrawl-mcp-server)** — Web scraping and crawling for AI clients.
+- **[B2B Influencers](https://b2binfluencer.marketing/for-agents/)** — Find B2B newsletters and podcasts by topic and check sponsor mentions against source material.
 - **[DeepResearch MCP](https://github.com/OctagonAI/octagon-deep-research-mcp)** — AI-powered deep research workflows.
 - **[Exa MCP](https://github.com/exa-labs/exa-mcp-server)** — Search engine designed for AI applications.
 - **[Fetch MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch)** — Fetch and convert web content for AI usage.
