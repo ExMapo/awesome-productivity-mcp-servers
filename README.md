@@ -120,6 +120,7 @@ Tools that help AI organize information visually.
 - **[Perplexity MCP](https://github.com/ppl-ai/modelcontextprotocol)** — Real-time web research powered by Perplexity.
 - **[Search1API MCP](https://github.com/fatwang2/search1api-mcp)** — Search, crawl, and retrieve web information.
 - **[Tavily MCP](https://github.com/tavily-ai/tavily-mcp)** — Search and extract information for AI agents.
+- **[WebExtrator MCP](https://github.com/AceDataCloud/WebExtratorMCP)** — Extract structured fields from public research pages and retrieve the asynchronous results in batches through a metered API.
 
 ---
 
