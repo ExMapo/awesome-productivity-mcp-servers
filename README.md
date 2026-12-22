@@ -53,6 +53,7 @@ Tools that help AI organize information visually.
 - **[Notion MCP](https://github.com/makenotion/notion-mcp-server)** — Official Notion MCP server for connecting AI assistants with Notion.
 - **[Obsidian MCP](https://github.com/MarkusPfundstein/mcp-obsidian)** — Interact with Obsidian through its REST API.
 - **[Paperless MCP](https://github.com/baruchiro/paperless-mcp)** — Manage documents and metadata stored in Paperless-NGX.
+- **[Quarry MCP](https://thestoryshack.com/writer-mcp/)** — Retrieve manuscript scenes and linked worldbuilding notes through a hosted MCP server with OAuth.
 - **[Slite MCP](https://github.com/fajarmf/slite-mcp)** — Search and retrieve knowledge stored in Slite.
 
 ---
