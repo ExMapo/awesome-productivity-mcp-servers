@@ -148,6 +148,7 @@ Tools that help AI organize information visually.
 - **[Mailtrap MCP](https://github.com/railsware/mailtrap-mcp)** — Integrate AI workflows with Mailtrap.
 - **[Microsoft 365 MCP](https://github.com/softeria/ms-365-mcp-server)** — Connect to Outlook and other Microsoft 365 services.
 - **[MintMCP](https://github.com/mintmcp/servers)** — Gmail, Outlook, and calendar integrations.
+- **[Autotouch AI](https://github.com/Autotouch-AI/autotouch-mcp)** — Official Connected Apps MCP server for [Autotouch AI](https://www.autotouch.ai) to run B2B prospect research, email and LinkedIn sequences, unified inbox workflows, and 2-way Attio/HubSpot CRM sync from MCP clients.
 
 ---
 
