@@ -91,6 +91,7 @@ Tools that help AI organize information visually.
 
 - **[Cal.com MCP](https://github.com/Danielpeter-99/calcom-mcp)** — Manage Cal.com event types, bookings, and scheduling data.
 - **[CalDAV MCP](https://github.com/dominik1001/caldav-mcp)** — Expose calendar operations to AI assistants through CalDAV.
+- **[Eventtia MCP](https://github.com/Eventtia/connect-mcp-server)** — Official remote MCP server (`https://connect-mcp.eventtia.com/mcp`, OAuth 2.1) with 51 tools to manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant.
 - **[MintMCP](https://github.com/mintmcp/servers)** — MCP integrations for Google Calendar, Gmail, Outlook Calendar, and Outlook.
 - **[Nextcloud Calendar MCP](https://github.com/Cheffromspace/mcp-nextcloud-calendar)** — Manage calendars, events, and attendees.
 - **[Routine MCP](https://github.com/routineco/mcp-server)** — Work with calendar events, tasks, and notes.
@@ -381,4 +382,5 @@ Individual MCP projects listed here may use their own licenses.
 <p align="center">
   Built for the MCP community 💜
 </p>
+
 
