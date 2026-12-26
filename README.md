@@ -140,6 +140,7 @@ Tools that help AI organize information visually.
 
 # 📧 Email Productivity
 
+- **[Donezo Inbox](https://donezoinbox.com/integrations/claude-and-codex/docs/)** — Search and organize Gmail and Outlook messages, draft replies, and use dedicated agent inboxes with OAuth and send approval by default.
 - **[Email MCP](https://github.com/Shy2593666979/mcp-server-email)** — Send emails through several major email providers.
 - **[Email Send MCP](https://github.com/YUHAI0/email-send-mcp)** — Lightweight MCP for sending emails.
 - **[IMAP MCP](https://github.com/dominik1001/imap-mcp)** — Access email through IMAP.
