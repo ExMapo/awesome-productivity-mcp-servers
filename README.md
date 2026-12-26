@@ -202,6 +202,7 @@ Tools that help AI organize information visually.
 # 📊 Data & Spreadsheets
 
 - **[BigQuery MCP](https://github.com/LucasHild/mcp-server-bigquery)** — Query BigQuery data through MCP.
+- **[CargoScope](https://cargoscope.io/ai-apps)** — Compare estimated arrivals with confirmed ocean container moves and check pickup deadlines.
 - **[Excel MCP](https://github.com/haris-musa/excel-mcp-server)** — Read, write, format, chart, and manage Excel workbooks.
 - **[Invokely](https://invokely.ai/docs)**: Query source-cited official statistics by indicator and place, with time series, comparisons, and rankings for the U.S., EU, Spain, other countries and the world.
 - **[MotherDuck MCP](https://github.com/motherduckdb/mcp-server-motherduck)** — Query and analyze MotherDuck and DuckDB data.
