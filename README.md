@@ -369,6 +369,7 @@ Together, we can build a useful directory of productivity-focused MCP servers.
 
 - [Statsnet](https://github.com/usenetstate/statsnet-mcp) - Background check any company in the world: registration, executives, courts and finances. Remote: `https://statsnet.co/mcp` · Registry: `io.github.usenetstate/statsnet`
 - **[Movahedi Privacy API](https://movahedi.ca/developers)** - Read-only Canadian privacy law data over anonymous Streamable HTTP: enforcement actions, 263-term glossary, Quebec Law 25 checklist. Remote: `https://movahedi.ca/mcp` · Registry: `ca.movahedi/privacy`
+- **[IPtorch](https://iptorch.com/free-patent-search-connector)** - Free public remote MCP server (`https://iptorch.com/mcp/open`) for mechanical patent prior-art search across US utility grants (1976+) and EP publications (Dec 1978+) with verbatim quoted passages and claim-chart links (also on [npm](https://www.npmjs.com/package/iptorch-mcp) and [PyPI](https://pypi.org/project/iptorch-mcp/)).
 
 ## License
 
