@@ -221,6 +221,7 @@ Tools that help AI organize information visually.
 - **[Memory-Plus](https://github.com/Yuchen20/Memory-Plus)** — Local persistent RAG memory for AI assistants.
 - **[ORANO](https://oranoai.com/mcp)** — Read-only, hosted access to your ORANO library: projects built from saved Reels, videos, articles and PDFs, with summaries, ordered tasks, video context and curated memory facts.
 - **[Qdrant MCP](https://github.com/qdrant/mcp-server-qdrant/)** — Build semantic memory on top of Qdrant.
+- **[QuoteMem](https://github.com/QuoteMem/QuoteMem)** — Retrieve past decisions through MCP with their exact source quotes and earlier versions.
 - **[Screenpipe MCP](https://github.com/screenpipe/screenpipe/tree/main/packages/screenpipe-mcp)** — Search locally captured screen text and audio history for recall, meeting notes, and work summaries.
 
 ---
