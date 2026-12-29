@@ -79,6 +79,7 @@ Tools that help AI organize information visually.
 - **[Dart MCP](https://github.com/its-dart/dart-mcp-server)** — Interact with project, task, and document data.
 - **[Jira Context MCP](https://github.com/rahulthedevil/Jira-Context-MCP)** — Give AI coding assistants access to Jira ticket context.
 - **[Jira MCP](https://github.com/ahmetbarut/jira-mcp)** — Query Jira boards, issues, and user data.
+- **[Lazee](https://lazee.io/docs/mcp)** — Let AI agents claim and hand off tasks on a shared board, with exclusive leases and approval requests to people.
 - **[Linear MCP](https://github.com/tacticlaunch/mcp-linear)** — Connect AI assistants with Linear.
 - **[Orbit by Noveum](https://orbit.noveum.ai/mcp)** - Manage issues, projects, sprints, docs and files through a hosted MCP server with workspace-scoped OAuth.
 - **[Plane MCP](https://github.com/makeplane/plane-mcp-server)** — Manage Plane projects, work items, and cycles through AI.
