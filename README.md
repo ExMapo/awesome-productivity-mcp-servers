@@ -228,6 +228,7 @@ Tools that help AI organize information visually.
 # ✍️ Content & Publishing
 
 - **[Contentful MCP](https://github.com/ivo-toby/contentful-mcp)** — Manage Contentful content through AI.
+- **[ContentOS](https://trycos.ai/docs/mcp)** — Review the publishing calendar, save drafts and schedule LinkedIn and X posts.
 - **[DevHub MCP](https://github.com/devhub/devhub-cms-mcp)** — Manage website and CMS content.
 - **[Kontent.ai MCP](https://github.com/kontent-ai/mcp-server)** — Create and manage CMS content.
 - **[OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** — Compose and edit videos through MCP using editable plan.json timelines, with optional provider-backed generation.
