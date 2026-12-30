@@ -196,6 +196,7 @@ Tools that help AI organize information visually.
 - **[Shipvela](https://shipvela.com/integrations/codex)** — Create website projects, deploy supported GitHub repositories and inspect deployment status, build logs and usage through a remote OAuth MCP server.
 - **[Sourcerer MCP](https://github.com/st3v3nmw/sourcerer-mcp)** — Semantic code search and navigation.
 - **[XRAY](https://github.com/srijanshukla18/xray)** — Map code structure, find symbols, and analyze change impact.
+- **[Zipline](https://zipline.fast/docs/mcp)** — Read logs, rerun jobs and check the cost of GitHub Actions runs on Zipline runners through a remote MCP server with OAuth.
 
 ---
 
