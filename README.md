@@ -109,6 +109,7 @@ Tools that help AI organize information visually.
 
 # 🔎 Research & Web Search
 
+- **[Altworthy MCP](https://altworthy.com/agents)** — Find alternatives to Big Tech apps and compare ownership, prices and licenses using dated sources.
 - **[AnyCrawl MCP](https://github.com/any4ai/anycrawl-mcp-server)** — Web scraping and crawling for AI clients.
 - **[DeepResearch MCP](https://github.com/OctagonAI/octagon-deep-research-mcp)** — AI-powered deep research workflows.
 - **[Exa MCP](https://github.com/exa-labs/exa-mcp-server)** — Search engine designed for AI applications.
