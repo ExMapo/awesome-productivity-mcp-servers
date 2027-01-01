@@ -101,6 +101,7 @@ Tools that help AI organize information visually.
 # 🎙️ Meetings & Transcription
 
 - **[Audioscrape MCP](https://www.audioscrape.com/docs/mcp)** — Search podcasts, interviews, talks, and private audio.
+- **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** — Shared MCP chatrooms, threaded replies, pins, `@mention` wakes across 15+ coding agents, and OKR/task DAG coordination via `https://agents-chat.com/mcp` or `npx -y agentschat-mcp@latest`.
 - **[Carbon Voice MCP](https://github.com/PhononX/cv-mcp-server)** — Work with voice messages, conversations, folders, and voice memos.
 - **[tl;dv MCP](https://gitlab.com/tldv/tldv-mcp-server)** — Connect AI agents with Google Meet, Zoom, and Microsoft Teams.
 - **[YouTube MCP](https://github.com/anaisbetts/mcp-youtube)** — Retrieve YouTube subtitles for analysis and summarization.
